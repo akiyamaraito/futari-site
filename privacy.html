@@ -114,7 +114,38 @@
 <p>Hatchfire shows no ads, sells nothing and uses no analytics. It has no account and no online features. Anything the game keeps, such as settings or progress, is stored only on your device. The game does not collect or share any personal information. If you write to us about the game, we use your email address only to reply.</p>
 
 <h2 id="vermilion-edict">Vermilion Edict</h2>
-<p>Vermilion Edict is in early testing. The test version shows no ads, sells nothing and uses no analytics. It has no account and no online features. Anything the game keeps, such as settings or progress, is stored only on your device. The game does not collect or share any personal information. If you write to us about the game, we use your email address only to reply. If a later version adds ads, purchases or analytics, this section will be updated before that version is released.</p>
+<p>Vermilion Edict is a kingdom strategy game on Google Play. There is no account and no login. Your progress (runs, rulers and levels unlocked, purchases and settings) is stored only on your device.</p>
+<p>The game is in early testing. The first test versions show no ads, sell nothing and send no analytics. The rest of this section describes the versions that include ads, purchases and analytics; those versions use these services from Google and Unity:</p>
+
+<h3>1. Google AdMob (ads)</h3>
+<p>The game shows two kinds of ads. Rewarded ads play only when you choose to watch one by tapping a button, for example to double a reward at the end of a run. Full-screen ads may appear on the screen after a run ends, never during a run. There are no banner ads. To load and show ads, measure them and prevent fraud, the Google Mobile Ads SDK collects and shares with Google:</p>
+<ul>
+<li>your device's IP address, which may be used to estimate your general location (approximate location);</li>
+<li>your interactions with the app and the ads, such as app launches, taps and video views;</li>
+<li>diagnostic information, such as app launch time, hang rate and energy usage;</li>
+<li>device identifiers: the Android advertising ID and the app set ID.</li>
+</ul>
+<p>In the European Economic Area, the United Kingdom and Switzerland, the game shows Google's consent form before any ad is loaded, and the game's Settings screen opens the form again so you can change your choice at any time.</p>
+
+<h3>2. Google Analytics for Firebase and Firebase Remote Config</h3>
+<p>To understand how the game is played and improve it, the game sends a small set of events to Google Analytics for Firebase: which screens are opened, when a run starts and ends (ruler, difficulty, year reached, result, lives left, time), when a battle is lost, which tutorial steps are completed or skipped, the in-game currency earned and spent, rulers and upgrades unlocked, when a rewarded ad is offered, watched or closed early, when a full-screen ad is shown, the estimated revenue each ad earned (an amount in currency, never tied to your name), and how a purchase ended (completed, cancelled or failed; no payment details). Google Analytics identifies the app installation with an app-instance identifier, not with your name or email. Where a consent form is shown, analytics stays off until you answer it.</p>
+<p>Firebase Remote Config lets us adjust game settings, such as prices in in-game currency or how often full-screen ads may appear, without an app update. To fetch them, the game sends Google an app-instance identifier and basic device information (app version, language, country).</p>
+
+<h3>3. Firebase Crashlytics (crash reports)</h3>
+<p>When the game crashes or hits an error, Firebase Crashlytics (from Google) sends a report so we can find and fix the bug. A report contains the error and a stack trace (where in the game's code it happened), the device model, the Android version, the app version and a Crashlytics installation identifier. It is not used for advertising and is not sold. The reports are processed by Google on our behalf and are not shared with anyone else.</p>
+
+<h3>4. In-app purchases (Google Play Billing and Unity In-App Purchasing)</h3>
+<p>The game sells optional items for real money, such as a one-time unlock of the full game and packs of in-game currency. Payments are handled entirely by Google Play: we never see your card or payment details. When you buy something, the game receives the order from Google Play (product, order and purchase token, and a receipt signed by Google), gives you the item and keeps the order number on your device so it is never given twice.</p>
+<p>The game uses Unity In-App Purchasing, a library made by Unity Technologies, to talk to Google Play. This library sends Unity a record of each purchase step (started, paid, failed or completed) with the product, the order number, price, currency and country, the Google receipt, and basic device information (device model, operating system, language, time of install, app version). It does not send your advertising ID. Unity processes this data under its own privacy policy.</p>
+
+<p>All of this data is encrypted in transit. Google and Unity process it under their own policies:</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Firebase privacy and data disclosure (including Crashlytics): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+<li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
+</ul>
+<p>How to delete your data: <a href="vermilion-edict/delete-data.html">step-by-step guide</a>.</p>
 </main>
 
 <footer>
