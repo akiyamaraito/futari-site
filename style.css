@@ -7,6 +7,7 @@
   --ink-soft: #7a6352;
   --coral: #f2785c;
   --teal: #4fb0a5;
+  --mint: #a6dace;
   --line: #ecd9c6;
 }
 * { box-sizing: border-box; }
@@ -30,7 +31,7 @@ img { max-width: 100%; display: block; }
 .nav a:hover { color: var(--ink); }
 
 /* Hero */
-.hero { background: var(--peach) url("img/header.jpg") center / cover no-repeat; }
+.hero { background: url("img/hero-pixel.png") center / auto 100% no-repeat, linear-gradient(90deg, var(--peach) 50%, var(--mint) 50%); }
 .hero .inner { min-height: 420px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 56px 20px; }
 .hero .logo { width: 132px; height: 132px; border-radius: 34px; box-shadow: 0 10px 30px rgba(160, 80, 50, .25); }
 .hero h1 { margin: 22px 0 6px; font-size: clamp(32px, 6vw, 48px); line-height: 1.1; letter-spacing: -.5px; }
