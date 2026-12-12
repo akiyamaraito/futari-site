@@ -18,7 +18,7 @@
 
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="updated">Futari Productions · Last updated: December 9, 2026</p>
+<p class="updated">Futari Productions · Last updated: December 13, 2026</p>
 
 <p>This policy explains what information our games use, why, and the choices you have. It covers every game Futari Productions publishes. Each game has its own section below, because each game is different.</p>
 
@@ -111,7 +111,8 @@
 <p>How to delete your data: <a href="delete-data.html#memory-card-puzzle">step-by-step guide</a>.</p>
 
 <h2 id="hatchfire">Hatchfire</h2>
-<p>Hatchfire shows no ads, sells nothing and uses no analytics. It has no account and no online features. Anything the game keeps, such as settings or progress, is stored only on your device. The game does not collect or share any personal information. If you write to us about the game, we use your email address only to reply.</p>
+<p>Hatchfire (Google Play package com.futari.hatchfire) was a dragon runner game in closed testing. Its versions up to version code 10 show no ads, sell nothing and use no analytics. They have no account and no online features; anything they keep, such as settings or progress, is stored only on your device, and they do not collect or share any personal information.</p>
+<p>From version code 11, the same Google Play app is a new game, Panel Twist. What it collects is described in its own section: <a href="#panel-twist">Panel Twist</a>. Updating the app replaces Hatchfire with Panel Twist; Hatchfire progress is not carried over.</p>
 
 <h2 id="vermilion-edict">Vermilion Edict</h2>
 <p>Vermilion Edict is a kingdom strategy game on Google Play. There is no account and no login. Your progress (runs, rulers and levels unlocked, purchases and settings) is stored only on your device.</p>
@@ -181,6 +182,29 @@
 </ul>
 <p>If you write to us about the game, we use your email address only to reply.</p>
 <p>How to delete your data: <a href="delete-data.html#rebound-keep">step-by-step guide</a>.</p>
+
+<h2 id="panel-twist">Panel Twist</h2>
+<p>Panel Twist is a color block puzzle game with a branching comic story, on Google Play. It is published under the Google Play app that was called Hatchfire (package com.futari.hatchfire): from version code 11, that app is this new game. Earlier Hatchfire versions are described in the <a href="#hatchfire">Hatchfire section</a>.</p>
+<p>There is no account and no login. Your progress (chapters and levels cleared, story choices, coins, boosters, the story book and settings) is stored only on your device. The current test version shows no ads and sells nothing. It uses three services from Google:</p>
+
+<h3>1. Google Analytics for Firebase</h3>
+<p>To understand how the game is played and improve it, the game sends a small set of events to Google Analytics for Firebase: when the game opens, when a level starts and ends (chapter, level, result, time played, boosters used and tiles left), when you keep playing after a loss, which story choice is picked at the end of a chapter, the coins earned and spent, and which language is selected. Google Analytics also records sessions automatically, identifies the app installation with an app-instance identifier, and derives an approximate location (country or region) from a masked IP address. It never receives your name, email or save file. The advertising settings of analytics (ad storage, ad user data and ad personalization) are turned off, so analytics does not use your advertising ID and the data is not used for ads. This test version has no ads and therefore no consent form; analytics runs for everyone who plays it. Analytics data is kept for 2 months.</p>
+
+<h3>2. Firebase Crashlytics (crash reports)</h3>
+<p>When the game crashes or hits an error, Firebase Crashlytics (from Google) sends a report so we can find and fix the bug. A report contains the error and a stack trace (where in the game's code it happened), the device model, the Android version, the app version, the game's state at the time and a Crashlytics installation identifier. Crash reporting is part of keeping the game working, so it runs for everyone. It is not used for advertising and is not sold. Reports are kept for at most 90 days.</p>
+
+<h3>3. Firebase Remote Config (game settings)</h3>
+<p>The game downloads some of its settings, such as rewards, prices in coins and game rules, from Firebase Remote Config, so we can adjust them without an app update. To do this, Firebase identifies the app installation with a Firebase installation identifier. No personal information and no progress is sent; if the download fails, the game uses the settings built into the app.</p>
+
+<p>The Google Mobile Ads software is included in the app for a later version, but in this version it is not started and shows nothing. Google processes the data above on our behalf; it is not shared with anyone else. All of it is encrypted in transit. Google processes it under its own policies:</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Firebase privacy and data disclosure (including Crashlytics): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+</ul>
+<p>If you write to us about the game, we use your email address only to reply.</p>
+<p>How to delete your data: <a href="delete-data.html#panel-twist">step-by-step guide</a>.</p>
+
 </main>
 
 <footer>
