@@ -185,18 +185,28 @@
 
 <h2 id="panel-twist">Panel Twist</h2>
 <p>Panel Twist is a color block puzzle game with a branching comic story, on Google Play. It is published under the Google Play app that was called Hatchfire (package com.futari.hatchfire): from version code 11, that app is this new game. Earlier Hatchfire versions are described in the <a href="#hatchfire">Hatchfire section</a>.</p>
-<p>There is no account and no login. Your progress (chapters and levels cleared, story choices, coins, boosters, the story book and settings) is stored only on your device. The current test version shows no ads and sells nothing. It uses three services from Google:</p>
+<p>There is no account and no login. Your progress (chapters and levels cleared, story choices, coins, boosters, the story book and settings) is stored only on your device. The game shows ads and sells nothing for real money. It uses these services from Google:</p>
 
-<h3>1. Google Analytics for Firebase</h3>
-<p>To understand how the game is played and improve it, the game sends a small set of events to Google Analytics for Firebase: when the game opens, when a level starts and ends (chapter, level, result, time played, boosters used and tiles left), when you keep playing after a loss, which story choice is picked at the end of a chapter, the coins earned and spent, and which language is selected. Google Analytics also records sessions automatically, identifies the app installation with an app-instance identifier, and derives an approximate location (country or region) from a masked IP address. It never receives your name, email or save file. The advertising settings of analytics (ad storage, ad user data and ad personalization) are turned off, so analytics does not use your advertising ID and the data is not used for ads. This test version has no ads and therefore no consent form; analytics runs for everyone who plays it. Analytics data is kept for 2 months.</p>
+<h3>1. Google AdMob (ads) and the Google consent form</h3>
+<p>The game shows ads from Google AdMob. Rewarded ads play only when you choose to watch one by tapping a button, for example to keep playing after a level is lost or to claim a daily gift. Full-screen ads may appear between levels, never while you are playing a level. From level 21 a small banner ad is shown at the bottom of the screen. To load and show ads, measure them and prevent fraud, the Google Mobile Ads SDK collects and shares with Google:</p>
+<ul>
+<li>your device's IP address, which may be used to estimate your general location (approximate location);</li>
+<li>your interactions with the app and the ads, such as app launches, taps and video views;</li>
+<li>diagnostic information, such as app launch time, hang rate and energy usage;</li>
+<li>device identifiers: the Android advertising ID and the app set ID.</li>
+</ul>
+<p>In the European Economic Area, the United Kingdom and Switzerland, the game shows Google's consent form (Google User Messaging Platform) before any ad is loaded, and analytics stays off until you answer it. "Privacy options" in the game's Settings opens the form again so you can change your choice at any time. The form stores your choice on your device.</p>
 
-<h3>2. Firebase Crashlytics (crash reports)</h3>
+<h3>2. Google Analytics for Firebase</h3>
+<p>To understand how the game is played and improve it, the game sends a small set of events to Google Analytics for Firebase: when the game opens, when a level starts and ends (chapter, level, attempt number, result, the reason a level was lost, time played, boosters used and tiles left), when you keep playing after a loss, which story choice is picked at the end of a chapter, the coins earned and spent, which language is selected, when a rewarded ad is offered, watched to its reward, closed early or fails to show, when a full-screen ad is shown, and the estimated revenue each ad earned (an amount in currency, with the ad format, never tied to your name). Google Analytics also records sessions automatically, identifies the app installation with an app-instance identifier, and derives an approximate location (country or region) from a masked IP address. It never receives your name, email or save file. Where a consent form is shown, analytics and its advertising settings follow your answer; elsewhere analytics may use the advertising ID. Analytics data is kept for 2 months.</p>
+
+<h3>3. Firebase Crashlytics (crash reports)</h3>
 <p>When the game crashes or hits an error, Firebase Crashlytics (from Google) sends a report so we can find and fix the bug. A report contains the error and a stack trace (where in the game's code it happened), the device model, the Android version, the app version, the game's state at the time and a Crashlytics installation identifier. Crash reporting is part of keeping the game working, so it runs for everyone. It is not used for advertising and is not sold. Reports are kept for at most 90 days.</p>
 
-<h3>3. Firebase Remote Config (game settings)</h3>
+<h3>4. Firebase Remote Config (game settings)</h3>
 <p>The game downloads some of its settings, such as rewards, prices in coins and game rules, from Firebase Remote Config, so we can adjust them without an app update. To do this, Firebase identifies the app installation with a Firebase installation identifier. No personal information and no progress is sent; if the download fails, the game uses the settings built into the app.</p>
 
-<p>The Google Mobile Ads software is included in the app for a later version, but in this version it is not started and shows nothing. Google processes the data above on our behalf; it is not shared with anyone else. All of it is encrypted in transit. Google processes it under its own policies:</p>
+<p>Analytics, crash and settings data are processed by Google on our behalf and are not shared with anyone else; ad data is collected by Google as described above. All of it is encrypted in transit. Google processes it under its own policies:</p>
 <ul>
 <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 <li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
