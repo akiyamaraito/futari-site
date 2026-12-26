@@ -18,7 +18,7 @@
 
 <main class="doc">
 <h1>Privacy Policy</h1>
-<p class="updated">Futari Productions · Last updated: December 17, 2026</p>
+<p class="updated">Futari Productions · Last updated: December 26, 2026</p>
 
 <p>This policy explains what information our games use, why, and the choices you have. It covers every game Futari Productions publishes. Each game has its own section below, because each game is different.</p>
 
@@ -256,6 +256,49 @@
 </ul>
 <p>If you write to us about the game, we use your email address only to reply.</p>
 <p>How to delete your data: <a href="delete-data.html#peekaboom">step-by-step guide</a>.</p>
+
+<h2 id="mawling">Mawling</h2>
+<p>Mawling is a monster hunting game for Android (package com.futari.nuotquai). It is in testing and not yet publicly available. There is no account and no login. Your progress (stats, body parts, gems, purchases and settings) is saved on your device, and the game itself never sends it anywhere. If backup is turned on in your Android settings, Android may include this saved data in your Google backup and restore it on a new phone; Android controls this, not the game. The game offers optional rewarded ads (section 1), sells optional items for real money (section 2), measures how it is played (section 3), sends crash reports (section 4) and can check Google Play for a newer version (section 5). Some test versions use test ads and a test shop where no payment is taken.</p>
+
+<h3>1. Google AdMob (rewarded ads) and the Google consent form</h3>
+<p>An ad plays only when you tap a button to watch one for a reward. There are no banners and no ads that appear on their own. Ads are offered only after about an hour of play. For advertising, analytics (measuring ads) and fraud prevention, the Google Mobile Ads SDK collects and shares with Google, as Google describes for this SDK:</p>
+<ul>
+<li>your device's IP address, which may be used to estimate your general location (approximate location); the game does not ask for location permission;</li>
+<li>your interactions with the app and the ads, such as app launches, taps and video views;</li>
+<li>diagnostic information, such as crash logs, app launch time, hang rate and energy usage;</li>
+<li>device and account identifiers: the Android advertising ID, the app set ID and, where applicable, other identifiers related to accounts signed in on your device, even though the game itself has no accounts.</li>
+</ul>
+<p>In the European Economic Area, the United Kingdom and Switzerland, the game shows Google's consent form (Google User Messaging Platform) before any ad is loaded, and analytics stays off until you answer it. "Ad privacy options" in Settings opens the form again so you can change your choice at any time. Google may ask again later. The form stores your choice on your device. It is provided by Google and processes data under Google's policies; ads may still be shown without personalization if you say no.</p>
+
+<h3>2. In-app purchases (Google Play Billing and Unity In-App Purchasing)</h3>
+<p>The game sells packs of gems and two hunting journals. Payments are handled by Google Play: we never see your card or payment details. When you buy something, the game receives the order from Google Play (product, order number, purchase token and signed receipt), checks it on your device and keeps the order number on your device so an item is never given twice. Journals are tied to your Google Play account and can be restored with "Restore purchases" in Settings after a reinstall; gems are not restored.</p>
+<p>Unity In-App Purchasing, the library that talks to Google Play, sends Unity a record of each purchase step (started, paid, failed or completed) with the product, order number, price, currency, country, the Google receipt and basic device information. Unity processes this data under its own privacy policy.</p>
+
+<h3>3. Google Analytics for Firebase</h3>
+<p>To understand how the game is played, the game sends events to Google Analytics for Firebase: when the game opens, each hunting trip (which monster, which area, how far and how long, and whether you passed other monsters on the way), bosses beaten, when you fall and to which monster, parts gained, worn or evolved, which panels are opened, which settings are changed, which graphics level the game picked for your phone and how fast it was drawing at that moment, where in the game world the Unstuck button is used, medals, chests and quests, ads offered and watched with the estimated revenue, and which shop item is tapped and how the purchase ended. Google Analytics also records sessions, an app-instance identifier, the device model, the app version, completed purchases with price and currency, and an approximate location derived from a masked IP address. It never receives your name, email or save file. Where a consent form is shown, analytics follows your answer; elsewhere analytics may use the advertising ID. Analytics data is kept for 2 months.</p>
+
+<h3>4. Firebase Crashlytics (crash reports)</h3>
+<p>When the game crashes or hits an error, Firebase Crashlytics (from Google) sends a report so we can fix the bug. A report contains the error and a stack trace (where in the game's code it happened), the device model, the Android version, the app version, the state of the game at that moment (for example the highest area you reached), a Crashlytics installation identifier and a Firebase installation identifier. Crash reporting runs for everyone, including people who say no in the consent form, because it is part of keeping the game working. It is not used for advertising and is not sold. Reports are kept for at most 90 days.</p>
+
+<h3>5. Update check and email support</h3>
+<p>The game asks Google Play whether a newer version is available, once after it opens and when you tap "Check for updates" in Settings. "Email support" in Settings opens your own email app with a message that already contains the game version, the phone model and the Android version, so we can help you. That email goes out only if you send it, and we use your email address only to reply.</p>
+
+<h3>6. Deleting your data</h3>
+<ul>
+<li><strong>On your device:</strong> uninstall Mawling, or open Android Settings → Apps → Mawling → Storage → Clear storage. This removes your progress and settings from the device at once.</li>
+<li><strong>In your Android backup:</strong> if backup is on, a copy may stay in your Google backup and come back when you reinstall. Delete it in Android Settings → Google → Backup, or in Google Drive → Backups (the exact menus depend on your phone).</li>
+<li><strong>Analytics and crash reports:</strong> these are deleted automatically after the times above. To ask for this sooner, email <a href="mailto:hi@futariproductions.com?subject=Mawling%20data%20deletion">hi@futariproductions.com</a> with the subject "Mawling data deletion" and tell us your phone model and roughly when you played. We reply within 30 days, delete the data we control that we can find for your device, and tell you what we cannot reach.</li>
+<li><strong>Ads and purchases:</strong> ad data is held by Google, and payment and purchase records by Google Play and Unity, under their own policies. We cannot delete them for you. You can reset or delete your advertising ID in your Android settings.</li>
+</ul>
+
+<p>Analytics and crash data are processed by Google on our behalf; ad data is collected by Google as described in section 1, and purchase data by Google and Unity as described in section 2. All of it is encrypted in transit. Google and Unity process it under their own policies:</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Firebase privacy and data disclosure (including Crashlytics): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+<li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
+</ul>
+<p>Terms: <a href="terms.html#mawling">terms of service, Mawling</a>.</p>
 </main>
 
 <footer>
